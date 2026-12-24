@@ -1,0 +1,7 @@
+name: My First Pipeline
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello, Runner la test oduthu!"
