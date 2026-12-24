@@ -4,4 +4,6 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Hello, Runner la test oduthu!"
+      - uses: actions/checkout@v4
+      - run: ls -la
+      - run: cat README.md
